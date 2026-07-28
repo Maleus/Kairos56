@@ -7,7 +7,8 @@ backend:
   name: github
   repo: Maleus/Kairos56   # ← change when redeploying for another chapter
   branch: v2              # ← switch to main after the v2 → main cutover
-  # base_url: https://sveltia-cms-auth.<your-subdomain>.workers.dev
+  base_url: https://kairos56.com   # OAuth handler hosted on this domain (Pages Function)
+  auth_endpoint: oauth/authorize
 
 media_folder: static/uploads
 public_folder: /uploads
