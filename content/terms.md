@@ -14,7 +14,7 @@ By accessing kairos56.com or joining the Kairos 56 team roster, you agree to the
 
 This site supports the Kairos Prison Ministry — WTSP Chapter. It provides:
 
-- Information about Kairos 56 (September 17–20, 2026 at West Tennessee State Penitentiary)
+- Information about {{< event "name" >}} ({{< event "dates" >}} at {{< chapter "facility" >}})
 - A team dashboard for registered volunteers (schedule, roster, tasks, announcements)
 - SMS and email communications for team coordination
 

@@ -14,7 +14,7 @@ We collect only the information you voluntarily provide:
 
 - **Contact information:** Name, email address, and phone number when you join the Kairos 56 team roster.
 - **Communications:** Messages you send to us via email or SMS.
-- **Site usage:** Standard web server logs (IP address, browser type, pages visited) are collected by Netlify for security and performance.
+- **Site usage:** Standard web server logs (IP address, browser type, pages visited) are collected by Cloudflare for security and performance.
 
 We do not sell, rent, or share your personal information with any third party.
 
