@@ -1,40 +1,37 @@
 meetings:
-  - number: '1'
-    date: Sat, Aug 1
+  - number: —
+    date: Sat, Jan 9
     notes: Leader Planning
+  - number: '1'
+    date: Sat, Jan 16
+    notes: '**First Team Meeting!**'
   - number: '2'
-    date: Sat, Aug 8
-    notes: First Meeting!
+    date: Sat, Jan 23
+    notes: ''
   - number: '3'
-    date: Sat, Aug 15
+    date: Sat, Jan 30
     notes: ''
   - number: '4'
-    date: Sat, Aug 22
+    date: Sat, Feb 6
     notes: ''
   - number: '5'
-    date: Sat, Aug 29
+    date: Sat, Feb 13
     notes: ''
-  - number: —
-    date: Sat, Sept 5
-    notes: Skip — Labor Day
   - number: '6'
-    date: Sat, Sept 12
+    date: Sat, Feb 20
     notes: ''
   - number: '7'
-    date: Sat, Sept 19
+    date: Sat, Feb 27
     notes: ''
-  - number: '8'
-    date: Sat, Sept 26
-    notes: ''
-  - number: '9'
-    date: Fri, Oct 2
+  - number: —
+    date: Fri, Mar 5
     notes: '**Commissioning Dinner**'
-  - number: '10'
-    date: Sat, Oct 3
+  - number: '8'
+    date: Sat, Mar 6
     notes: Final prep
   - number: —
-    date: Sun, Oct 4
+    date: Sun, Mar 7
     notes: '**Cookie Packout**'
   - number: —
-    date: Oct 8–11
+    date: Mar 11–14
     notes: '**Kairos 56 Weekend**'

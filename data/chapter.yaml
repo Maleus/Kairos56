@@ -15,7 +15,7 @@ facility_short: "WTSP"
 # The current event (weekend/retreat)
 event:
   name: "Kairos 56"
-  dates: "October 8–11, 2026"
+  dates: "March 11–14, 2027"
   location: "WTSP"
   # what the event is called generically on the site ("weekend", "retreat")
   event_type: "weekend"
