@@ -12,4 +12,4 @@ The WTSP chapter serves West Tennessee State Penitentiary and is run entirely by
 
 ## Kairos 56
 
-Our next weekend is **Kairos 56**, scheduled for September 17–20, 2026 at WTSP. A team of volunteers is currently forming and preparing. If you're interested in serving, please [contact us](/contact/).
+Our next weekend is **Kairos 56**, scheduled for March 11–14, 2027 at WTSP. A team of volunteers is currently forming and preparing. If you're interested in serving, please [contact us](/contact/).
