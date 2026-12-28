@@ -1,32 +1,32 @@
 meetings:
-  - number: —
-    date: Sat, Jan 9
-    notes: Leader Planning
   - number: '1'
-    date: Sat, Jan 16
+    date: Sat, Jan 9
     notes: '**First Team Meeting!**'
   - number: '2'
-    date: Sat, Jan 23
+    date: Sat, Jan 16
     notes: ''
   - number: '3'
-    date: Sat, Jan 30
+    date: Sat, Jan 23
     notes: ''
   - number: '4'
-    date: Sat, Feb 6
+    date: Sat, Jan 30
     notes: ''
   - number: '5'
-    date: Sat, Feb 13
+    date: Sat, Feb 6
     notes: ''
   - number: '6'
-    date: Sat, Feb 20
+    date: Sat, Feb 13
     notes: ''
   - number: '7'
+    date: Sat, Feb 20
+    notes: ''
+  - number: '8'
     date: Sat, Feb 27
     notes: ''
   - number: —
     date: Fri, Mar 5
     notes: '**Commissioning Dinner**'
-  - number: '8'
+  - number: '9'
     date: Sat, Mar 6
     notes: Final prep
   - number: —
